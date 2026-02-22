@@ -35,7 +35,7 @@ Risk Levels:
 
 ---
 
-### Entrant
+## Entrant
 | ID | User Story | Points | Risk | Midway Release |
 |----|------------|--------|------|---------------|
 | US 01.01.01 | Join waiting list | 5 | Medium | Yes |
