@@ -1,6 +1,5 @@
 Welcome to the Lottery-Legend wiki!
 
-## <a name="Team"></a>
 ## Team Members
 
 | [Chongshan Guo](https://github.com/AKzmzggg) | [Eric Ding](https://github.com/EricDing0626) | [Hongchen Li](https://github.com/hongche4) | [Haochen Jia](https://github.com/Hudson-Jia) | [Keven Isaak](https://github.com/NevekKI) | [Xuanting Liu](https://github.com/csbaobao) | 
