@@ -11,5 +11,5 @@ Welcome to the Lottery-Legend wiki!
 
 ## Part 2
 - [Product Backlog](https://github.com/CMPUT301W26legend/Lottery-Legend/blob/main/doc/Lottery-Legend%20Backlog.pdf)
-- [User Interface Mockup and Storyboard Sequences](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/CRC-Card)
-- [Object-Oriented Analysis]
+- [User Interface Mockup and Storyboard Sequences](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/Object%E2%80%90Oriented-Analysis)
+- [Object-Oriented Analysis](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/Object%E2%80%90Oriented-Analysis)
