@@ -36,7 +36,7 @@ Risk Levels:
 ## Entrant
 | ID | User Story | Points | Risk | Midway Release |
 |----|------------|--------|------|---------------|
-| US 01.01.01 | Join waiting list | 5 | Medium | Yes |
+| US 01.01.01 | Join waiting list for an event | 5 | Medium | Yes |
 | US 01.01.02 | Leave waiting list | 3 | Low | Yes |
 | US 01.01.03 | View available events | 5 | Medium | Yes |
 | US 01.01.04 | Filter events | 5 | Medium | No |
