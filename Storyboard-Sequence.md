@@ -1,5 +1,5 @@
 ## [Part2]()
-- [Create Profile Flow]()
+### Create Profile Flow
 ![](https://github.com/CMPUT301W26legend/Lottery-Legend/blob/main/doc/Create%20profile.png)
 
 - [Entrant Event Flow]()
