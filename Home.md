@@ -9,7 +9,7 @@ Welcome to the Lottery-Legend wiki!
 ## <a name="P2"></a>
 
 ## Part 2
-- [Product Backlog](https://github.com/CMPUT301W26legend/Lottery-Legend/blob/main/doc/Lottery-Legend%20Backlog.pdf)
+- [Product Backlog](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/Product-Backlog)
 - [User Interface Mockup](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/User-Interface-Mockup)
 - [Storyboard Sequence](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/Storyboard-Sequence)
 - [Object-Oriented Analysis](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/Object%E2%80%90Oriented-Analysis)
