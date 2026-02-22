@@ -33,8 +33,6 @@ Risk Levels:
 | Admin     | 8  | 31 |
 | **Total** | **46** | **192** |
 
----
-
 ## Entrant
 | ID | User Story | Points | Risk | Midway Release |
 |----|------------|--------|------|---------------|
