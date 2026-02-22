@@ -74,7 +74,7 @@ Risk Levels:
 | US 02.06.01 | View invited entrants | 3 | Low | Yes |
 | US 02.06.02 | View cancelled entrants | 2 | Low | Yes |
 | US 02.06.03 | Final entrants list | 3 | Low | Yes |
-| US 02.06.04 | Cancel non-responderse | 5 | Medium | No |
+| US 02.06.04 | Cancel non-responders | 5 | Medium | No |
 | US 02.06.05 | Export final entrants list CSV | 5 | Medium | No |
 | US 02.07.01 | Notify waiting entrants  | 3 | Low | Yes |
 | US 02.07.02 | Notify selected entrants  | 3 | Low | Yes |
