@@ -35,7 +35,7 @@ Risk Levels:
 
 ## Entrant
 | ID | User Story | Points | Risk | Midway Release |
-|----|------------|--------|------|---------------|
+|----|------------|:--------:|------|:---------------:|
 | US 01.01.01 | Join waiting list for an event | 5 | Medium | Yes |
 | US 01.01.02 | Leave waiting list | 3 | Low | Yes |
 | US 01.01.03 | View available events | 5 | Medium | Yes |
@@ -59,7 +59,7 @@ Risk Levels:
 ## Organizer
 
 | ID | User Story | Points | Risk | Midway Release |
-|----|------------|--------|------|---------------|
+|----|------------|:--------:|------|:---------------:|
 | US 02.01.01 | Create event + QR | 8 | High | Yes |
 | US 02.01.04 | Set registration period | 3 | Low | Yes |
 | US 02.02.01 | View waiting list | 3 | Low | Yes |
@@ -83,7 +83,7 @@ Risk Levels:
 ## Admin
 
 | ID | User Story | Points | Risk | Midway Release |
-|----|------------|--------|------|---------------|
+|----|------------|:--------:|------|:---------------:|
 | US 03.01.01 | Remove events | 3 | Low | Yes |
 | US 03.02.01 | Remove profiles | 3 | Low | Yes |
 | US 03.03.01 | Remove images | 3 | Low | Yes |
