@@ -2,7 +2,7 @@
 [BackLog Part 2](https://github.com/CMPUT301W26legend/Lottery-Legend/blob/main/doc/Lottery-Legend%20Backlog.pdf)
 ## Estimation Process
 
-### Story point
+## Story point
 
 Story points are a unit of measurement used in Agile frameworks to estimate the relative effort, complexity, risk, and uncertainty required to complete a user story.
 
