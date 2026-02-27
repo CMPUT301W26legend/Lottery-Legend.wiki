@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W26legend/Lottery-Legend/blob/main/doc/CRC%20Card.png)
+Test
