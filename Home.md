@@ -13,3 +13,9 @@ Welcome to the Lottery-Legend wiki!
 - [User Interface Mockup](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/User-Interface-Mockup)
 - [Storyboard Sequence](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/Storyboard-Sequence)
 - [Object-Oriented Analysis](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/Object-Oriented-Analysis)
+
+## Part 3
+- [Product Backlog](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/Product-Backlog)
+- [User Interface Mockup](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/User-Interface-Mockup)
+- [Storyboard Sequence](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/Storyboard-Sequence)
+- [Object-Oriented Analysis](https://github.com/CMPUT301W26legend/Lottery-Legend/wiki/UML)
