@@ -412,54 +412,72 @@ Completion criteria define the required functionality that must be implemented t
 
 **Completion Criteria**
 
-- Admin can delete events from database  
+- Admin can browse through list of events
+- Admin can remove events permanently from database
+- Admin can see if event was deleted successfully
 
 
 ### US 03.02.01 — Remove Profiles
 
 **Completion Criteria**
 
-- Admin can delete user profiles  
+- Admin can browse through entrant profiles
+- Admin can remove entrants permanently from the database
+- Admin can see if entrant was removed successfully
 
 
 ### US 03.03.01 — Remove Images
 
 **Completion Criteria**
 
-- Admin can remove uploaded images from storage  
+- Admin can browse through all uploaded images
+- Admin can identify associated event from image
+- Admin can remove images permanently from database
+- Admin can see if an image was removed successfully
 
 
 ### US 03.04.01 — Browse Events
 
 **Completion Criteria**
 
-- Admin can view all events in system  
+- Admin can see a list of all events
+- Admin can see summarized event in a list
+- Admin can see full event details  
 
 
 ### US 03.05.01 — Browse Profiles
 
 **Completion Criteria**
 
-- Admin can view all user profiles  
+- Admin can see a list of all profiles
+- Admin can scroll through entire list of profiles
+- Admin can view full profile details
+- Admin sees updated list if profiles are removed
 
 
 ### US 03.06.01 — Browse Images
 
 **Completion Criteria**
 
-- Admin can browse uploaded images  
+- Admin can browse through all uploaded images
+- Admin can identify the associated events from images
+- Admin can remove images
+- Admin can see if image was successfully removed
 
 
 ### US 03.07.01 — Remove Organizers
 
 **Completion Criteria**
 
-- Admin can revoke organizer privileges  
+- Admin can identify the organizers associated with events
+- Admin can browse through organizer profiles
+- Admin can remove organizers permanently from the database
+- Admin can see if organizer was removed successfully
 
 
 ### US 03.08.01 — Review Notification Logs
 
 **Completion Criteria**
-
-- Admin can view notification logs  
-- Each log contains sender, receiver, event, title, and message  
+- Admin can see a list of all sent notifications
+- Admin can see notification details 
+- Admin can see who the notification was sent to and who sent it 
