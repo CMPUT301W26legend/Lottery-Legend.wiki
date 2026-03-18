@@ -6,9 +6,9 @@ AKzmzggg started: 1. US 01.02.01  2. US 01.07.01 3. US 01.04.03
 
 csbaobao started: 1. US 01.02.02  2. US 01.02.04  3. US 01.06.01
 
-hongche4 started: 1. US 01.01.01  2. US 01.01.02  2. US 01.01.03  3. US 01.05.04
+hongche4 started: 1. US 01.01.01  2. US 01.01.02  3. US 01.01.03  4. US 01.05.04
 
-EricDing0626 & Hudson-Jia started: 1. US 02.01.01  2. US 02.01.04  2. US 02.03.01  3. US 02.04.01  4. US 02.04.02
+EricDing0626 & Hudson-Jia started: 1. US 02.01.01  2. US 02.01.04  3. US 02.03.01  4. US 02.04.01  5. US 02.04.02
 
 ### Week 10 (March 9 - March 13)
 ---
@@ -18,9 +18,9 @@ AKzmzggg finished: 1. US 01.02.01  2. US 01.07.01
 
 csbaobao finished: 1. US 01.02.02  2. US 01.02.04  3. US 01.06.01
 
-hongche4 finished: 1. US 01.01.01  2. US 01.01.02  2. US 01.01.03  3. US 01.05.04
+hongche4 finished: 1. US 01.01.01  2. US 01.01.02  3. US 01.01.03  4. US 01.05.04
 
-EricDing0626 & Hudson-Jia finished: 1. US 02.01.01  2. US 02.01.04  2. US 02.03.01  3. US 02.04.01  4. US 02.04.02
+EricDing0626 & Hudson-Jia finished: 1. US 02.01.01  2. US 02.01.04  3. US 02.03.01  4. US 02.04.01  5. US 02.04.02
 
 ### Week 11 (March 16 - March 20)
 ---
