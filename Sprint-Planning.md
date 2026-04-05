@@ -34,10 +34,12 @@ Hudson-Jia started: 1. US 02.02.01  2. US 02.06.02
 
 EricDing0626 Started: 1. US 02.07.02
 
-kisaak started: 1. US 03.08.01 2. US 03.10.01 
+kisaak started: 1. US 03.08.01 2. US 03.10.01 3. US 03.04.01
 
 ### Week 12 (March 23 - March 27)
 ---
+kisaak finished: 1. US 03.08.01 2. US 03.10.01 3. US 03.04.01
+kisaak started: 1. US 03.09.01 2. US 02.01.03 
 
 ### Week 13 (March 30 - April 3)
 ---
