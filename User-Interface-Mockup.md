@@ -1,4 +1,4 @@
-## [Part 2]()
+## [Part 4](Mockup and storyboard sequence)
 ### Entrant
 ![](https://github.com/CMPUT301W26legend/Lottery-Legend/blob/main/doc/entrant-new.png)
 ![](https://github.com/CMPUT301W26legend/Lottery-Legend/blob/main/doc/Entrant.png)
