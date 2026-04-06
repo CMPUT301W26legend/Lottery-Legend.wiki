@@ -43,4 +43,5 @@ kisaak started: 1. US 03.09.01 2. US 02.01.03
 
 ### Week 13 (March 30 - April 3)
 ---
+kisaak : worked on UML diagram and fixing small bugs 
 
